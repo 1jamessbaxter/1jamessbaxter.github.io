@@ -1,3 +1,0 @@
-{"name":"example-download-valid","status":"pass"}
-{"name":"example-corrupt-file","status":"fail"}
-{"name":"example-manual-review","status":"skip"}

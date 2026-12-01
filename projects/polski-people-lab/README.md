@@ -1,22 +1,14 @@
 # Polski People Lab
 
-A personal Polish-learning app built around choosing what to study: custom word packs, flashcards, listening, spelling, and grammar practice.
+A Polish learning app with flashcards, audio, quizzes, and custom word packs. Choose what to work on and add your own vocabulary.
 
-[All projects](../../README.md) · [Study workflow and vocabulary organization](implementation.md) · [Watch the demo](https://1jamessbaxter.github.io/assets/polski-people-lab-trailer.mp4)
+[Back to portfolio](https://1jamessbaxter.github.io/#polish) · [All projects](../../README.md)
 
 ![Polski People Lab study dashboard](../../assets/polski-people-lab.jpg)
 
-**Web application** · Private personal project
+- Select a word pack or make a custom collection.
+- Practice English to Polish, Polish to English, or audio-only cards.
+- Review spelling and meaning in quizzes.
+- Work on grammar, verb forms, and pronunciation.
 
-## A quick tour
-
-- Choose a vocabulary pack or build a custom collection.
-- Practice recognition, written answers, or listening.
-- Set a session length and focus on due or weaker words.
-- Adjust whether answers require exact Polish marks.
-
-**The interesting part:** the interface treats vocabulary as one shared library and packs as references to it. That avoids maintaining a different copy of the same word for every study mode.
-
-[Read the implementation notes](implementation.md) · [Evidence & media](../../docs/evidence.md)
-
-Project showcase — development source maintained privately.
+The app is a private personal project.
