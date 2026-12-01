@@ -17,3 +17,11 @@ box.addEventListener('click', event => {
   }
 });
 document.querySelector('#year').textContent = new Date().getFullYear();
+
+// Keep sound from overlapping when a visitor starts another trailer.
+const trailers = Array.from(document.querySelectorAll('video'));
+trailers.forEach(video => {
+  video.addEventListener('play', () => {
+    trailers.forEach(other => { if (other !== video) other.pause(); });
+  });
+});
