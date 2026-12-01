@@ -10,7 +10,7 @@ Things I've been building.
 - [Catland Island](projects/catland-island/README.md) — A 2D game about cats, village life, and exploring a woodland world.
 - [Yonduh](projects/yonduh/README.md) — A voxel adventure with terrain, characters, inventory systems, and tools for building the world.
 - [Game Launcher](projects/launcher/README.md) — A desktop launcher for my games.
-- [Polish learning app](projects/scianka-polish/README.md) — A web app I built to practice Polish.
+- [Polski People Lab](projects/polski-people-lab/README.md) — Polish flashcards, audio, quizzes, and custom word packs.
 
 ## Websites
 
