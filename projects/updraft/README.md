@@ -1,11 +1,22 @@
 # Updraft
 
-A first-person airship adventure for solo play or a crew of up to four. Scavenge supplies, repair the ship, and explore together.
+A first-person airship adventure: scavenge supplies, repair the ship, and keep an expedition moving, alone or with a crew of up to four.
 
-[Back to portfolio](https://1jamessbaxter.github.io/#updraft) · [All projects](../../README.md)
+[All projects](../../README.md) · [Moving-ship networking and a concrete velocity bug](implementation.md) · [Watch the demo](https://1jamessbaxter.github.io/assets/updraft-trailer.mp4)
 
-![The Updraft airship beside a mountain camp](../../assets/updraft-hero.webp)
+![Updraft airship beside a mountain camp](../../assets/updraft-hero.webp)
 
-[Watch the trailer](https://1jamessbaxter.github.io/#updraft-video)
+**Godot · GDScript** · In development
 
-![The airship deck](../../assets/updraft-deck.webp)
+## A quick tour
+
+- A moving ship with flight stations, cargo, and physical interactions.
+- Shared ship state with locally controlled players.
+- Named expeditions and checkpoint recovery.
+- Development tools for inspecting gameplay and network behavior.
+
+**The interesting part:** a player can stand on a turning ship while their own movement and the ship's movement arrive over the network at different times. The implementation uses ship-relative positions and buffered snapshots to keep those responsibilities separate.
+
+[Read the implementation notes](implementation.md) · [Evidence & media](../../docs/evidence.md)
+
+Project showcase — development source maintained privately.
